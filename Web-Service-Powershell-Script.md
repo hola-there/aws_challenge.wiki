@@ -12,5 +12,13 @@
 7. Deactivated access to IAM role from non-US Endpoints
     * Users should only have access from where they are normally located. So either VPN usage is needed or they need special temporary endpoint access depending on their role and situation.
 8. Install AWSPowerShell on Windows PowerShell: https://docs.aws.amazon.com/powershell/latest/userguide/pstools-getting-set-up-windows.html#ps-installing-awswindowspowershell
-9. 
+9. Install IIS/Enabled the feature: 
+    * Sources:
+        * https://docs.microsoft.com/en-us/powershell/module/servermanager/install-windowsfeature?view=winserver2012r2-ps
+        * https://www.ionos.com/help/server-cloud-infrastructure/server-administration/installing-iis-on-a-server-with-windows-server-minimal-installation/
+10. Ensuring that Windows updates are downloaded and will inform the user: 
+    * Sources:
+        * https://docs.microsoft.com/de-de/security-updates/windowsupdateservices/18127499#windows-update-agent-environment-options-registry-keys
+        * https://stackoverflow.com/questions/11993125/change-windows-updates-setting-with-powershell
+11. 
 
