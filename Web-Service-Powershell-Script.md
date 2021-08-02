@@ -20,6 +20,7 @@
     * Sources:
         * https://docs.microsoft.com/de-de/security-updates/windowsupdateservices/18127499#windows-update-agent-environment-options-registry-keys
         * https://stackoverflow.com/questions/11993125/change-windows-updates-setting-with-powershell
-11. Creating a new site: https://docs.microsoft.com/en-us/powershell/module/iisadministration/new-iissite?view=windowsserver2019-ps
-12. 
+11. Installing IISAdministration: https://docs.microsoft.com/en-us/powershell/module/iisadministration/?view=windowsserver2019-ps
+12. Creating a new site: https://docs.microsoft.com/en-us/powershell/module/iisadministration/new-iissite?view=windowsserver2019-ps
+ 
 
