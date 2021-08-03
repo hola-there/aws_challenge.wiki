@@ -24,7 +24,9 @@
 12. Creating a new site: https://docs.microsoft.com/en-us/powershell/module/iisadministration/new-iissite?view=windowsserver2019-ps
 
 
-Added the design library noted in [built with (in the readme)](https://github.com/hola-there/aws_challenge#built-with) as a submodule: https://git-scm.com/book/en/v2/Git-Tools-Submodules
+* Added the design library noted in [built with (in the readme)](https://github.com/hola-there/aws_challenge#built-with) as a submodule: https://git-scm.com/book/en/v2/Git-Tools-Submodules
+* Connected the "served" branch to the directory "**C:\ANCILE**"
+
 
  
 
