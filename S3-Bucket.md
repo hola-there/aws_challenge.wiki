@@ -6,3 +6,4 @@
         * ~~https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/about-githubs-ip-addresses~~
 1. Ditched the option above for a native integration between aws and s3 buckets: https://medium.com/avmconsulting-blog/automate-static-website-deployment-from-github-to-s3-using-aws-codepipeline-16acca25ebc1
 1. Had an issue with the codepipeline. So since I am using submodules to make management of my dependencies easier. I have to add a codebuild action to my codepipeline so that I can make sure that git submodules are also included/placed into the s3 bucket: https://stackoverflow.com/a/64163023
+    * https://docs.aws.amazon.com/codepipeline/latest/userguide/troubleshooting.html#codebuild-role-connections
