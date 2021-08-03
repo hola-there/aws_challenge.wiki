@@ -1,0 +1,1 @@
+1. Followed the following instructions from an AWS Support Page: https://aws.amazon.com/premiumsupport/knowledge-center/ec2-instance-access-s3-bucket/
